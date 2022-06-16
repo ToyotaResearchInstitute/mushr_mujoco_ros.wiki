@@ -14,7 +14,7 @@
 3. Create a catkin workspace (like `mushr_ws`) and create a `src` directory in there
 4. Clone the following directories into the src directory:
 
-    a) https://github.com/prl-mushr/mushr_sim.git
+    a) git@github.com:tbalch-tri/mushr_sim.git
 
     b) https://github.com/prl-mushr/mushr.git
 
