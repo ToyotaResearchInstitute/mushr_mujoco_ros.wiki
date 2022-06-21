@@ -14,14 +14,14 @@
 3. Create a catkin workspace (like `mushr_ws`) and create a `src` directory in there
 4. Clone the following directories into the src directory:
 
-    a) https://github.com/tbalch-tri/mushr_sim
+    a) https://github.com/ToyotaResearchInstitute/mushr_sim
 
     b) https://github.com/prl-mushr/mushr.git
 
     c) https://github.com/prl-mushr/mushr_base.git 
 5. Set up the mushr mujoco ros wrapper
 
-    a) Clone the mushr mujoco ros repo into the src directory: https://github.com/tbalch-tri/mushr_mujoco_ros 
+    a) Clone the mushr mujoco ros repo into the src directory: https://github.com/ToyotaResearchInstitute/mushr_mujoco_ros
 
     b) Check out the `open-source-mujoco-update` branch
 
